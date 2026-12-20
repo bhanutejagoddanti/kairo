@@ -8,6 +8,17 @@ Everything runs **inside the app**. There is no server: the app talks directly t
 
 ---
 
+## Download
+
+| APK | For | Size |
+|---|---|---:|
+| [**kairo-arm64-v8a.apk**](https://github.com/bhanutejagoddanti/kairo/raw/main/release/kairo-arm64-v8a.apk) | Almost all phones from 2017 on (**pick this one**) | 16.1 MB |
+| [kairo-armeabi-v7a.apk](https://github.com/bhanutejagoddanti/kairo/raw/main/release/kairo-armeabi-v7a.apk) | Older 32-bit phones | 13.4 MB |
+
+Requires Android 8.0+. To install, open the downloaded file on your phone and allow "Install unknown apps" for your browser or file manager when asked. Then open **Settings → Gemini AI** in the app and paste your key from [Google AI Studio](https://aistudio.google.com). Checksums are in [`release/SHA256SUMS.txt`](release/SHA256SUMS.txt).
+
+---
+
 ## Screenshots
 
 | Home | Assistant | Calendar |
