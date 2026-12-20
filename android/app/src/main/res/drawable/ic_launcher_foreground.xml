@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kairo mark: a confident check whose rising stroke ends in an AI spark. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M37,56 L48.5,67.5 L68,46"
+        android:strokeColor="#FFFFFFFF" android:strokeWidth="8.5"
+        android:strokeLineCap="round" android:strokeLineJoin="round" android:fillColor="#00000000"/>
+    <path android:pathData="M74,27 Q75.6,35.4 84,37 Q75.6,38.6 74,47 Q72.4,38.6 64,37 Q72.4,35.4 74,27 Z"
+        android:fillColor="#FFFFB27A"/>
+</vector>

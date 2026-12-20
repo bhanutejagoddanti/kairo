@@ -1,0 +1,25 @@
+.toolchain/
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+android/key.properties
+android/keystore/
+android/.gradle/
+android/local.properties
+
+# Release outputs and logs (rebuild with scripts/build_release.sh)
+dist/
+build_logs/
+
+# Signing material and secrets – never commit
+*.jks
+*.keystore
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.vscode/
