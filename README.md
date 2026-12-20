@@ -8,6 +8,28 @@ Everything runs **inside the app**. There is no server: the app talks directly t
 
 ---
 
+## Screenshots
+
+| Home | Assistant | Calendar |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/home.png" width="240"> | <img src="docs/screenshots/assistant.png" width="240"> | <img src="docs/screenshots/calendar.png" width="240"> |
+| Greeting, today's progress ring, **Plan my day**, quick capture and the next tasks with deadline and estimate. | Plain-language requests become real tasks. The label under each reply shows which Gemini model answered; created tasks appear as chips. | Week strip and day timeline. Tasks are placed in your working hours (shaded) around existing blocks. **Auto-plan** fills free time. |
+
+| Insights | Settings | Onboarding |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/insights.png" width="240"> | <img src="docs/screenshots/settings.png" width="240"> | <img src="docs/screenshots/onboarding.png" width="240"> |
+| Completion and on-time rates, pending/overdue counts, streak, a completed-per-day chart, estimated vs. actual time and recent activity. | Paste your Gemini API key (encrypted with Android Keystore). Also: model fallback chain, Kairo's voice, working hours, reminders and theme. | Three short intro pages. Notification permission is requested at the end. |
+
+**How it flows**
+
+1. **Capture**: type or tap the mic on Home or Assistant. Without a key, an offline parser still adds tasks ("Call mom tomorrow 5pm 30m high priority").
+2. **Understand**: Gemini turns the request into function calls (`create_task`, `generate_schedule`, …). The app validates every argument before anything is written.
+3. **Plan**: a deterministic scheduler places the tasks in your free time, respecting dependencies, deadlines, breaks and locked blocks. Big changes and deletions show a confirmation card first.
+4. **Remind & recover**: reminders fire before deadlines and blocks. Missed blocks are rescheduled automatically when you reopen the app.
+5. **Talk**: with a key, the mic opens a hands-free **voice conversation** (Gemini Live). It listens continuously, replies in a natural voice, and you can interrupt it by talking or tapping the orb.
+
+---
+
 ## Features
 
 | Area | What it does |
